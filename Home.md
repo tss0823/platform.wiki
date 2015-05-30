@@ -1,1 +1,1 @@
-Welcome to the platform wiki!
+公共平台jar
